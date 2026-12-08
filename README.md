@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sandhiyavelu95/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Sandhiyavelu95/Leetcode/tree/master/1872-stone-game-viii) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sandhiyavelu95/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2256-minimum-average-difference](https://github.com/Sandhiyavelu95/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sandhiyavelu95/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Sandhiyavelu95/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sandhiyavelu95/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sandhiyavelu95/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Sandhiyavelu95/Leetcode/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/Sandhiyavelu95/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Sandhiyavelu95/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sandhiyavelu95/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## Zero-Sum Game
